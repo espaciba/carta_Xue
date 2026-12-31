@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Xue Alessandra Sofia ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            box-sizing: border-box;
+        }
+
+        .card-perspective {
+            perspective: 1000px;
+            width: 340px;
+            height: 520px;
+        }
+
+        .card {
+            width: 100%;
+            height: 100%;
+            position: relative;
+            transform-style: preserve-3d;
+            transition: transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+        }
+
+        /* Giro al hacer clic o pasar el mouse */
+        .card-perspective:hover .card,
+        .card.flipped {
+            transform: rotateY(180deg);
+        }
+
+        .card-face {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        /* Cara frontal (Imagen) */
+        .card-front {
+            background-color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card-front img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .hint-badge {
+            position: absolute;
+            bottom: 15px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #ffffff;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            backdrop-filter: blur(4px);
+        }
+
+        /* Cara trasera (Texto) */
+        .card-back {
+            background-color: #ffffff;
+            transform: rotateY(180deg);
+            padding: 24px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            text-align: left;
+            border: 2px solid #f0f0f0;
+            overflow-y: auto;
+        }
+
+        .card-back h2 {
+            margin-top: 0;
+            margin-bottom: 12px;
+            color: #ff4b72;
+            font-size: 1.35rem;
+            text-align: center;
+            width: 100%;
+        }
+
+        .card-back p {
+            color: #4a4a4a;
+            line-height: 1.55;
+            font-size: 0.9rem;
+            margin: 0 0 12px 0;
+        }
+
+        .card-back .firma {
+            margin-top: 8px;
+            font-weight: bold;
+            color: #ff4b72;
+            font-style: italic;
+            text-align: right;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card-perspective">
+        <div class="card" onclick="this.classList.toggle('flipped')">
+
+            <!-- CARA FRONTAL -->
+            <div class="card-face card-front">
+                <img src="imagen.jpeg" alt="Para Xue Alessandra Sofia">
+                <div class="hint-badge">✨ Toca para girar</div>
+            </div>
+
+            <!-- CARA TRASERA -->
+            <div class="card-face card-back">
+                <h2>Para Xue Alessandra Sofia ❤️</h2>
+                <p>
+                    Antes de conocerte mi vida ya era algo que sentía aburrido y sin propósito, luego llegaste tu siendo tan cariñosa y mostrando tus sentimientos directamente hacia mi, no creí que una persona como yo pudiera experimentar el amor tan especial como el que tú me haces experimentar ahora, desde que te conocí hasta ahora todos mis buenos recuerdos son mayormente de ti.
+                </p>
+                <p>
+                    Recuerdo todo lo que hemos vivido este año, cuando terminamos jaja, cuando jugamos Roblox para pasar masmorra, cunado me regalaste el pase también fui increíblemente feliz, cuando me enseñas que comes y terminas dándome hambre jajaj.
+                </p>
+                <p>
+                    Este año a sido el mejor porque fue contigo así como el año pasado espero que este año tengamos más recuerdos y pase más cosas hermosas a tu lado cariño siempre soy feliz a tu lado quiero llenarte de regalos todos los días aunque me limita la distancia aún así quiero hacerte feliz por siempre y mientras pueda te amo mi niña grande.
+                </p>
+                <p class="firma">Xue Alessandra Sofia ❤️</p>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
+
